@@ -9,6 +9,6 @@ Creator: Oliver Toldy
 DHT11 and Thermistor sensors used to record temp and humidity, designed to have a 3-6V motor with both automatic and manual controls with the main source of feedback being on the serial monitor and on an LCD 1602. Error detection is also present with useful feedback in the event of one.
 
 ## Included Files
-Project Report (as .pdf)
-Arduino Code (as .ino)
-Project Video (as .mov)
+CPE 301 Final Project part 3.pdf (Project Report)
+CPE301FinalProject.ino (Code File)
+CPEFinalProject(compressed).mp4 (Video Demonstration)
